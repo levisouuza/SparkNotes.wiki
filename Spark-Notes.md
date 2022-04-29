@@ -7,12 +7,11 @@
 * Caso seja necessário fazer algo complexo, seria preciso encadear uma série de jobs de MapReduce e executá-los em sequência. Cada um desses jobs terão alta latência e não poderá começar até que o anterior tenha terminado.
 * O Spark permite que sejam desenvolvidos pipelines compostos por várias etapas complexas usando grafos direcionais acíclicos (DAG). Além disso, suporta o compartilhamento de dados da memória através desses grafos, de modo que os diferentes jobs possam trabalhar com os mesmos dados.
 
-CARACTERÍSTICAS DO SPARK
+## CARACTERÍSTICAS DO SPARK
 
-- O Spark funciona tanto na memória como em disco e, por isso, o Spark executa operações em disco quando os dados não cabem mais na memória. Assim, é possível usá-lo para o processamento de conjuntos de dados maiores que a memória agregada em um cluster. Ele armazenará a maior quantidade possível de dados na memória e, em seguida, irá persisti-los em disco.
+* O Spark funciona tanto na memória como em disco e, por isso, o Spark executa operações em disco quando os dados não cabem mais na memória. Assim, é possível usá-lo para o processamento de conjuntos de dados maiores que a memória agregada em um cluster. Ele armazenará a maior quantidade possível de dados na memória e, em seguida, irá persisti-los em disco.
 
-
-ECOSSISTEMA SPARK
+## ECOSSISTEMA SPARK
 
 - Spark Streaming
 - Spark SQL
