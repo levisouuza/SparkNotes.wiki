@@ -1,6 +1,4 @@
-# Spark Notes
-
-## Observation
+## Over View
 
 * Framework para processamento de big data construído com foco em velocidade, facilidade de uso e análises sofisticadas. 
 * Permite que aplicações em clusters Hadoop executem até 100x mais rápido em memória e até 10x mais rápido em disco.
